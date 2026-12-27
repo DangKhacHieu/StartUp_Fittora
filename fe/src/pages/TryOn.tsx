@@ -14,7 +14,6 @@ const MEASUREMENTS = {
 const MOCK_CLOTHES = [
     { id: 1, name: 'Áo thun Nam', gender: 'male', category: 'shirt', url: '/ao/ao_size_S.glb' },
     { id: 2, name: 'Quần Jean Nam', gender: 'male', category: 'pants', url: '/quan/quan_dai_3.glb' },
-    { id: 3, name: 'áo vest + quần sọt ', gender: 'female', category: 'shirt', url: '/ao/vest_pink.glb' },
     { id: 4, name: 'Áo Dài Đỏ ', gender: 'female', category: 'shirt', url: '/ao/aodai.glb' },
 
 ];
