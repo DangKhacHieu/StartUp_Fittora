@@ -1,5 +1,5 @@
 import { generateOTP, storeOTP, verifyOTP, getOTP } from '../services/otpService.js';
-import { sendMail } from '../utils/email.resend.js';
+import { sendMail } from '../utils/email.js';
 import { getRegistrationOTPTemplate, getPasswordResetOTPTemplate } from '../utils/emailTemplates.js';
 
 export const sendOTP = async (req, res) => {
